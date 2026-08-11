@@ -1,0 +1,534 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #09090f;
+  color: white;
+}
+
+
+/* NAVBAR */
+
+.navbar {
+  min-height: 75px;
+  padding: 0 5%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: #15151f;
+
+  border-bottom: 1px solid #292936;
+
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.5);
+}
+
+.logo {
+  color: #facc15;
+  text-decoration: none;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.links {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.links a {
+  color: #d4d4d8;
+  text-decoration: none;
+
+  padding: 10px 13px;
+
+  border-radius: 10px;
+
+  transition: 0.3s;
+}
+
+.links a:hover {
+  background: #eab308;
+  color: #111827;
+
+  transform: translateY(-3px);
+}
+
+
+/* PAGE */
+
+.page {
+  min-height: calc(100vh - 75px);
+
+  padding: 70px 7%;
+
+  text-align: center;
+
+  animation: pageIn 0.7s ease;
+}
+
+.page h1 {
+  font-size: 44px;
+  color: #facc15;
+}
+
+.page > p {
+  color: #a1a1aa;
+  font-size: 18px;
+}
+
+.big-icon {
+  font-size: 70px;
+
+  animation: float 2s infinite ease-in-out;
+}
+
+
+/* BUTTON */
+
+.button,
+button {
+  display: inline-block;
+
+  margin-top: 20px;
+
+  padding: 14px 25px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: #eab308;
+
+  color: #111827;
+
+  font-weight: bold;
+
+  text-decoration: none;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.button:hover,
+button:hover {
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 10px 30px
+    rgba(234, 179, 8, 0.35);
+}
+
+
+/* HOME */
+
+.home-cards {
+  max-width: 950px;
+
+  margin: 60px auto;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 25px;
+}
+
+.info-card,
+.large-card,
+.stat-card,
+.movie-card,
+.actor-card,
+.login-card,
+.form-card {
+  background: #161620;
+
+  border: 1px solid #2b2b38;
+
+  border-radius: 20px;
+
+  box-shadow:
+    0 15px 35px
+    rgba(0, 0, 0, 0.4);
+
+  transition: 0.4s;
+}
+
+.info-card {
+  padding: 30px;
+}
+
+.info-card:hover {
+  transform: translateY(-12px);
+
+  border-color: #facc15;
+}
+
+.info-card span {
+  font-size: 45px;
+}
+
+
+/* MOVIES */
+
+.movie-grid {
+  max-width: 1100px;
+
+  margin: 45px auto;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      auto-fit,
+      minmax(220px, 1fr)
+    );
+
+  gap: 25px;
+}
+
+.movie-card {
+  padding: 25px;
+
+  animation: cardIn 0.7s ease;
+}
+
+.movie-card:hover {
+  transform:
+    translateY(-12px)
+    scale(1.03);
+
+  border-color: #facc15;
+}
+
+.movie-icon {
+  height: 120px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 65px;
+
+  background: #22222d;
+
+  border-radius: 15px;
+}
+
+.movie-card h2 {
+  color: #facc15;
+}
+
+.movie-card p {
+  color: #a1a1aa;
+}
+
+.movie-card strong {
+  display: block;
+
+  color: #facc15;
+
+  font-size: 20px;
+}
+
+
+/* ACTORS */
+
+.actor-grid {
+  max-width: 1000px;
+
+  margin: 45px auto;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      auto-fit,
+      minmax(220px, 1fr)
+    );
+
+  gap: 25px;
+}
+/* Movie Star 1 */
+.actor-card:nth-child(1) h2 {
+  color: #ff4d6d;
+}
+
+/* Movie Star 2 */
+.actor-card:nth-child(2) h2 {
+  color: #38bdf8;
+}
+
+/* Movie Star 3 */
+.actor-card:nth-child(3) h2 {
+  color: #a78bfa;
+}
+
+/* Movie Star 4 */
+.actor-card:nth-child(4) h2 {
+  color: #4ade80;
+}
+.actor-card {
+  padding: 30px;
+  
+}
+
+.actor-card:hover {
+  transform: rotate(-2deg) translateY(-10px);
+
+  border-color: #facc15;
+}
+
+.actor-icon {
+  width: 80px;
+  height: 80px;
+
+  margin: auto;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #27272a;
+
+  font-size: 35px;
+}
+
+.actor-card strong {
+  color: #facc15;
+}
+
+
+/* DASHBOARD */
+
+.stats {
+  max-width: 1000px;
+
+  margin: 45px auto;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, 1fr);
+
+  gap: 20px;
+}
+
+.stat-card {
+  padding: 25px;
+}
+
+.stat-card:hover {
+  transform: translateY(-10px);
+
+  border-color: #facc15;
+}
+
+.stat-card span {
+  font-size: 35px;
+}
+
+.stat-card h2 {
+  font-size: 30px;
+
+  color: #facc15;
+}
+
+.stat-card p {
+  color: #a1a1aa;
+}
+
+.large-card {
+  max-width: 700px;
+
+  margin: 40px auto;
+
+  padding: 30px;
+}
+
+.progress-bar {
+  height: 25px;
+
+  background: #292936;
+
+  border-radius: 20px;
+
+  overflow: hidden;
+}
+
+.progress {
+  width: 75%;
+
+  height: 100%;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  background: #eab308;
+
+  color: #111827;
+
+  font-weight: bold;
+
+  animation: progress 1.5s ease;
+}
+
+
+/* FORMS */
+
+.form-card,
+.login-card {
+  max-width: 430px;
+
+  margin: 40px auto;
+
+  padding: 35px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 15px;
+}
+
+input,
+textarea {
+  width: 100%;
+
+  padding: 14px;
+
+  border: 1px solid #353542;
+
+  border-radius: 10px;
+
+  background: #0d0d15;
+
+  color: white;
+
+  outline: none;
+}
+
+textarea {
+  height: 120px;
+
+  resize: none;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #facc15;
+
+  box-shadow:
+    0 0 15px
+    rgba(250, 204, 21, 0.15);
+}
+
+
+/* ANIMATIONS */
+
+@keyframes pageIn {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cardIn {
+  from {
+    opacity: 0;
+    transform:
+      translateY(60px)
+      scale(0.9);
+  }
+
+  to {
+    opacity: 1;
+    transform:
+      translateY(0)
+      scale(1);
+  }
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes progress {
+  from {
+    width: 0;
+  }
+
+  to {
+    width: 75%;
+  }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .links {
+    justify-content: center;
+  }
+
+  .home-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .stats {
+    grid-template-columns:
+      repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .page h1 {
+    font-size: 32px;
+  }
+
+}
